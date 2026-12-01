@@ -26,7 +26,13 @@ claude plugin marketplace add Kugan-33/claude-skills-fr
 claude plugin install questionne-moi@skills-kugan
 ```
 
-In the Claude desktop app, where `/plugin` does not work: click **+** next to the prompt box, then **Plugins**, **Add marketplace** with `Kugan-33/claude-skills-fr`, then **Add plugin**.
+In the Claude desktop app (Code tab), where `/plugin` does not work:
+
+1. Open **Plugins** in the sidebar, then use the **Add** menu (top right) to add a marketplace: `Kugan-33/claude-skills-fr`.
+2. Scroll to the very bottom of the Plugins page. The section that lists the marketplaces added with Claude Code now shows `skills-kugan`: open it.
+3. Add **Questionne-moi** to this computer and confirm the warning. The plugin then appears in your plugins, marked as installed locally, and in the **+** menu next to the prompt box, under Plugins.
+
+The search box of the Plugins page did not find it in our tests: use the bottom section.
 
 The skill then starts on its own when a request is vague, or on demand with `/questionne-moi:questionne-moi` (also `/questionne-moi` when no other skill uses that name).
 
@@ -95,7 +101,13 @@ claude plugin marketplace add Kugan-33/claude-skills-fr
 claude plugin install questionne-moi@skills-kugan
 ```
 
-Dans l'application de bureau Claude, où `/plugin` ne fonctionne pas : clique sur **+** à côté de la zone de saisie, puis **Plugins**, **Add marketplace** avec `Kugan-33/claude-skills-fr`, puis **Add plugin**.
+Dans l'application de bureau Claude (onglet Code), où `/plugin` ne fonctionne pas :
+
+1. Ouvre **Plug-ins** dans la barre latérale, puis **Ajouter** (en haut à droite) > **Ajouter une marketplace**, et saisis `Kugan-33/claude-skills-fr`.
+2. Descends tout en bas de la page Plug-ins : la section **Sur cet ordinateur · Marketplaces ajoutés avec Claude Code** affiche `skills-kugan`. Ouvre-la.
+3. Clique sur **Ajouter à cet ordinateur** en face de **Questionne-moi**, puis sur **Continuer** dans l'avertissement. Le plug-in apparaît ensuite dans **Vos plug-ins** (mention « Installé localement ») et dans le menu **+** à côté de la zone de saisie, rubrique **Plug-ins**.
+
+La recherche de la page Plug-ins ne l'a pas trouvé lors de nos essais : passe par la section du bas.
 
 Le skill se déclenche ensuite tout seul quand une demande est floue, ou à la demande avec `/questionne-moi:questionne-moi` (aussi `/questionne-moi` si aucun autre skill ne porte ce nom).
 

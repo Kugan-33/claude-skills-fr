@@ -9,6 +9,7 @@
   "plugins": [
     {
       "name": "questionne-moi",
+      "displayName": "Questionne-moi",
       "source": "./",
       "strict": false,
       "skills": ["./skills/questionne-moi"],
