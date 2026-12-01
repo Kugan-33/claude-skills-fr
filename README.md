@@ -6,7 +6,7 @@ French-language [Agent Skills](https://agentskills.io) for Claude, by Kugan. Eac
 
 | Skill | What it does |
 | --- | --- |
-| [questionne-moi](skills/questionne-moi/) | French adaptation of Addy Osmani's [interview-me](https://github.com/addyosmani/agent-skills/tree/main/skills/interview-me). Before any plan, spec or code, Claude asks one question at a time, each with its own guess, until it is about 95% confident about what you really want. It then asks you to confirm a restatement with an explicit "yes". Version 1.0.0. |
+| [questionne-moi](skills/questionne-moi/) | French adaptation of Addy Osmani's [interview-me](https://github.com/addyosmani/agent-skills/tree/main/skills/interview-me). Before any plan, spec or code, Claude asks one question at a time, each with its own guess, until it is about 95% confident about what you really want. It then asks you to confirm a restatement with an explicit "yes". Version 1.0.1. |
 
 ## Installation
 
@@ -49,7 +49,7 @@ Add `-g` to install it for all your projects.
 ### claude.ai
 
 1. Download `questionne-moi.zip` from the [releases page](https://github.com/Kugan-33/claude-skills-fr/releases).
-2. On claude.ai, open the Skills section of the settings, then upload the ZIP. Code execution must be enabled.
+2. On claude.ai, open the Plugins page (skills are now managed there), add a plugin and upload the ZIP. Code execution must be enabled in the settings.
 
 The ZIP uses a shorter description, because claude.ai accepts at most 200 characters.
 
@@ -81,7 +81,7 @@ Des [skills](https://agentskills.io) (compétences) en français pour Claude, pa
 
 | Skill | Ce qu'il fait |
 | --- | --- |
-| [questionne-moi](skills/questionne-moi/) | Adaptation française du skill [interview-me](https://github.com/addyosmani/agent-skills/tree/main/skills/interview-me) d'Addy Osmani. Avant tout plan, cahier des charges ou code, Claude pose une question à la fois, chacune avec sa supposition, jusqu'à environ 95 % de confiance sur ce que tu veux vraiment. Il te fait ensuite confirmer une reformulation par un « oui » explicite. Version 1.0.0. |
+| [questionne-moi](skills/questionne-moi/) | Adaptation française du skill [interview-me](https://github.com/addyosmani/agent-skills/tree/main/skills/interview-me) d'Addy Osmani. Avant tout plan, cahier des charges ou code, Claude pose une question à la fois, chacune avec sa supposition, jusqu'à environ 95 % de confiance sur ce que tu veux vraiment. Il te fait ensuite confirmer une reformulation par un « oui » explicite. Version 1.0.1. |
 
 ## Installation
 
@@ -124,7 +124,7 @@ Ajoute `-g` pour l'installer dans tous tes projets.
 ### claude.ai
 
 1. Télécharge `questionne-moi.zip` depuis la [page des releases](https://github.com/Kugan-33/claude-skills-fr/releases).
-2. Sur claude.ai, ouvre la section Skills des paramètres, puis importe le ZIP. L'exécution de code doit être activée.
+2. Sur claude.ai, ouvre **Plug-ins**, puis **Ajouter** > **Importer un plug-in**, et choisis le ZIP. L'exécution de code doit être activée (Paramètres > Capacités).
 
 Le ZIP porte une description plus courte, car claude.ai accepte 200 caractères au plus.
 

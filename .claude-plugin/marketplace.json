@@ -13,7 +13,7 @@
       "source": "./",
       "strict": false,
       "skills": ["./skills/questionne-moi"],
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "French adaptation of Addy Osmani's interview-me: one question at a time, each with a guess, up to ~95% confidence, then an explicit yes before any plan — Adaptation française d'interview-me (Addy Osmani) : une question à la fois, chacune avec une supposition, jusqu'à ~95 % de confiance, puis un « oui » explicite avant tout plan",
       "author": {
         "name": "Kugan",

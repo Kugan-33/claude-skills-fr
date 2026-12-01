@@ -4,7 +4,7 @@ description: Fait émerger ce que l'utilisateur veut vraiment (et non ce qu'il c
 license: MIT (voir LICENSE.txt)
 metadata:
   lang: fr-FR
-  version: "1.0.0"
+  version: "1.0.1"
   source: "addyosmani/agent-skills, skills/interview-me (commit 1d32b88, 2026-08-19)"
 ---
 
@@ -70,10 +70,11 @@ SUPPOSITION : <ton hypothèse de réponse, avec le raisonnement qui l'a produite
 
 Attends la réaction de l'utilisateur avant de poser la question suivante.
 
-**Si l'outil de question interactive `AskUserQuestion` est disponible** (cas de Claude Code), pose chaque question avec lui plutôt qu'en texte : l'utilisateur répond d'un clic ou écrit sa propre réponse.
+**Si l'outil de question interactive `AskUserQuestion` est disponible** (Claude Code, claude.ai), pose chaque question avec lui plutôt qu'en texte : l'utilisateur répond d'un clic ou écrit sa propre réponse.
 
 - Une seule question par appel, jamais plusieurs dans le même appel.
-- Juste avant l'appel, écris en texte ton HYPOTHÈSE et ta CONFIANCE (ou ta lecture mise à jour).
+- Juste avant chaque appel, écris en texte tes deux lignes HYPOTHÈSE et CONFIANCE (format de l'étape 1, ou ta lecture mise à jour). Un appel qui n'est pas précédé de ces deux lignes est une erreur.
+- Commence aussi le texte de la question par ton hypothèse en une phrase courte, puis ta confiance et ce qui manque, et pose ensuite la question. Exemple : « Hypothèse : tu veux savoir où en est l'équipe pendant le point quotidien. Confiance ~30 % — manque : pour qui c'est et à quoi ressemble la réussite. Qui consultera ce tableau de bord : toi seul, ton équipe ou ta direction ? » L'utilisateur voit ainsi ton hypothèse et ta confiance même si le texte écrit avant l'appel est masqué ou absent.
 - La question doit se suffire à elle-même : le texte écrit avant l'appel peut être masqué tant que la boîte de dialogue est ouverte. Rappelle en quelques mots ce qui motive la question.
 - Première option : ta supposition, avec un libellé terminé par « (ma supposition) » ; sa description donne le raisonnement qui l'a produite.
 - Une à trois autres options : des réponses plausibles et nettement différentes à *cette* question ; la description de chacune dit en une ligne ce qu'elle changerait pour la suite.
@@ -245,6 +246,7 @@ Si un skill dédié à l'une de ces étapes est installé, propose-le à l'utili
 - L'utilisateur donne une réponse qui fait sérieux (« évolutif », « propre », « moderne ») et tu l'acceptes sans vérifier si c'est vraiment ce qu'il veut
 - Trois tours ou plus sans que ta confiance augmente visiblement : tu poses les mauvaises questions ; prends du recul et recadre
 - Un niveau de confiance inférieur à ~70 % sans raison jointe : l'utilisateur ne peut pas t'aider à combler l'écart s'il ne sait pas ce qui manque
+- Appeler la boîte de question sans écrire juste avant HYPOTHÈSE et CONFIANCE, ou sans commencer la question par ton hypothèse et ta confiance : l'utilisateur ne voit plus où en est l'entretien
 - Enregistrer le document d'intention avant la confirmation de l'utilisateur (le document lui-même sous-entend un oui qu'il n'a pas donné)
 - Omettre la ligne « Hors périmètre » dans la reformulation (le désaccord silencieux sur ce qu'on ne fait pas représente la moitié des malentendus)
 - Poser une question dont la réponse se trouvait déjà dans la conversation, les fichiers ou le code
@@ -257,6 +259,7 @@ Après avoir appliqué « questionne-moi » :
 - [ ] Une hypothèse explicite avec un niveau de confiance a été énoncée dès le premier tour
 - [ ] Chaque niveau de confiance inférieur à ~70 % était accompagné d'une raison d'une ligne (ce qui reste non résolu ou manquant)
 - [ ] Les questions ont été posées une à la fois, chacune avec la supposition de l'agent
+- [ ] Avec la boîte de question : chaque appel était précédé des lignes HYPOTHÈSE et CONFIANCE, et chaque question commençait par l'hypothèse, la confiance et ce qui manque
 - [ ] Au moins une relance « que voudrais-tu vraiment si tu n'avais pas à te justifier ? » a eu lieu quand l'utilisateur a donné une réponse qui fait sérieux ou qui s'en remet à l'usage
 - [ ] Une reformulation concrète (Résultat attendu / Pour qui / Pourquoi maintenant / Réussite / Contrainte / Hors périmètre) a été soumise à l'utilisateur
 - [ ] L'utilisateur a confirmé la reformulation par un oui explicite (pas « fais au mieux », pas « ça me va », pas un silence)
