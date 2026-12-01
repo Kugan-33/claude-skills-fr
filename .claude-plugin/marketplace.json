@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "skills-kugan",
+  "description": "French-language Agent Skills by Kugan — Skills Claude en français, par Kugan",
+  "owner": {
+    "name": "Kugan",
+    "url": "https://github.com/Kugan-33"
+  },
+  "plugins": [
+    {
+      "name": "questionne-moi",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/questionne-moi"],
+      "version": "1.0.0",
+      "description": "French adaptation of Addy Osmani's interview-me: one question at a time, each with a guess, up to ~95% confidence, then an explicit yes before any plan — Adaptation française d'interview-me (Addy Osmani) : une question à la fois, chacune avec une supposition, jusqu'à ~95 % de confiance, puis un « oui » explicite avant tout plan",
+      "author": {
+        "name": "Kugan",
+        "url": "https://github.com/Kugan-33"
+      },
+      "homepage": "https://github.com/Kugan-33/claude-skills-fr",
+      "repository": "https://github.com/Kugan-33/claude-skills-fr",
+      "license": "MIT",
+      "keywords": ["interview", "intent", "requirements", "questions", "french", "francais"]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# Fins de ligne Unix (LF) pour tous les fichiers texte, quel que soit le système
+* text=auto eol=lf
+# Archives : fichiers binaires, jamais modifiés par Git
+*.zip binary

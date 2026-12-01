@@ -1,0 +1,4 @@
+# Résultats des tests automatiques (flux bruts, chemins locaux) : jamais publiés
+tests/resultats/
+# Archives fabriquées pour claude.ai (jointes aux releases GitHub, pas au dépôt)
+dist/
